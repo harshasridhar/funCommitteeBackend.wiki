@@ -44,8 +44,8 @@
     * Method : POST
     * Query Parameter : 
       * username: username
-  *Response : 
-   * 200 OK
+  * Response : 
+    * 200 OK : <br>
      `{
     "type": "answersList",
     "list":
@@ -60,5 +60,6 @@
             ]
          },...
     ]
-   * 400 Bad Request
-     * INVALID_DATA_ACCESS
+    }`
+    * 400 Bad Request
+      * INVALID_DATA_ACCESS
