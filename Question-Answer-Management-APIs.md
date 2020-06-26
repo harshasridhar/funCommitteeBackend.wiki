@@ -25,3 +25,40 @@
       `{ 'type' : 'questionList', 'list' : [ {'type' : 'question', ... }, ... ] } ` <br>
        Refer to add question request body 
     * 401 Unauthorized
+* ## Submit Questionnaire
+  * Description: This API is used to upload the responses of a user
+  * Request : 
+    * URL : BaseUrl + /question/answer
+    * Method : POST
+    * Role : ADMIN
+    * Body : <br>
+      `{'type': 'answers', 'username': 'username@gmail.com', 'list': [{'questionId': 1, 'answer': 'Answer1'}, {'questionId': 2, 'answer': 'Answer2'}, {'questionId': 3, 'answer': 'Answer1'},...]}`
+  * Response
+    * 200 OK
+    * 400 Bad Request
+    * 401 Unauthorized
+* ## Get answers of other users for guessing
+  * Description : This API is used to fetch all answers, except for the current user
+  * Request : 
+    * URL : BaseUrl + /question/answer
+    * Method : POST
+    * Query Parameter : 
+      * username: username
+  *Response : 
+   * 200 OK
+     `{
+    "type": "answersList",
+    "list":
+    [
+        {
+            "type": "answers",
+            "id": 1,
+            "list": [
+                {"type":"questionIdAnswer","questionId":1,"answer":"Answer 1","tag":"Fictional Character"},
+                {"type":"questionIdAnswer","questionId":2,"answer":"Answer 2","tag":"Thief Scenario"},
+                {"type":"questionIdAnswer","questionId":3,"answer":"Answer 3","tag":"Favourite Pastime"},...
+            ]
+         },...
+    ]
+   * 400 Bad Request
+     * INVALID_DATA_ACCESS
