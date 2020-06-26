@@ -4,6 +4,7 @@
   * Description: This API is used to add user
   * Request
     * URL : BaseUrl + /user/register
+    * Method : POST 
     * Role : ADMIN
     * Body:<br>
           `{
@@ -21,6 +22,7 @@
 * Description: This API is used to authenticate a user using username and password, the authorization token obtained in this request is to be used for subsequent requests
   * Request
     * URL : BaseUrl + /authenticate
+    * Method : POST
     * Body : <br>
             `{ "username" : "username", "password" : "password" }`
    * Response
