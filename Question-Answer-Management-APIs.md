@@ -48,6 +48,7 @@
     * 200 OK : <br>
      `{
     "type": "answersList",
+    "percentageCompletion": 33.333333333333336,
     "list":
     [
         {
