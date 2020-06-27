@@ -63,3 +63,20 @@
     }`
     * 400 Bad Request
       * INVALID_DATA_ACCESS
+* ## Validate answer attempt
+  * Description : This API is used to validate an answer attempt
+  * Request : 
+    * URL : BaseUrl + /question/answer/submit
+    * Method : POST
+    * Request : <br>
+      The guessId passed in this body is the same as the id in the previous API <br>
+      `{"username":"abc@gmail.com","guessId":4,"answer":"cde@gmail.com"}` 
+    * Response :
+      * 200 OK <br>
+        `{"type":"answerAttempt","username":"abc@gmail.com","guessId":4,"status":"INCORRECT","answer":"cde@gmail.com","retriesLeft":2}` <br>
+        `{"type":"answerAttempt","username":"abc@gmail.com","guessId":4,"status":"CORRECT","answer":"cde@gmail.com","retriesLeft":1}`
+      * 400 Bad Request <br>
+        `{"errorId":4000,"errorCode":"MAX_ATTEMPTS_EXHAUSTED","message":"Max attempts exhausted!"}` <br>
+        `{"errorId":2001,"errorCode":"INVALID_ARGUMENTS","message":"Invalid guess id"}` <br>
+        `{"errorId":2002,"errorCode":"INVALID_DATA_ACCESS","message":"Invalid Data Access, this incident will be reported"}` <br>
+        `{"errorId":2002,"errorCode":"INVALID_DATA_ACCESS","message":"Data Invalid"}` <br>
