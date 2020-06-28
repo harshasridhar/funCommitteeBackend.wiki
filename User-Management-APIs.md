@@ -38,4 +38,29 @@
     * URL : BaseUrl + /user/users
     * Method: GET
   * Response : <br>
-    `{"type":"userList","list":["bcd@gmail.com","cde@gmail.com","def@gmail.com"]}`
+    `{
+    "type": "userList",
+    "list":
+    [
+        {
+            "type": "user",
+            "username": "abc@gmail.com",
+            "name": "Abc "
+        },
+        {
+            "type": "user",
+            "username": "bcd@gmail.com",
+            "name": "Bcd"
+        },
+        {
+            "type": "user",
+            "username": "cde@gmail.com",
+            "name": "Cde"
+        },
+        {
+            "type": "user",
+            "username": "def@gmail.com",
+            "name": "Def"
+        }
+    ]
+}`
