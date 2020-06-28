@@ -54,7 +54,9 @@
         {
             "type": "answers",
             "id": 1,
-            "status": "CORRECT | INCORRECT",
+            "status": "CORRECT | INCORRECT | UNATTEMPTED",
+            "answer": "",
+            "retriesLeft": 2,
             "list": [
                 {"type":"questionIdAnswer","questionId":1,"answer":"Answer 1","tag":"Fictional Character"},
                 {"type":"questionIdAnswer","questionId":2,"answer":"Answer 2","tag":"Thief Scenario"},
