@@ -29,4 +29,6 @@
      * 200 OK
        * Headers
          * Authorization: Bearer token
+       * Body <br>
+         `{"id":3,"username":"abc@gmail.com","name":"Abc ","password":null,"role":"USER","token":"eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhYmNAZ21haWwuY29tIiwiYXV0aG9yaXRpZXMiOlsiUk9MRV9VU0VSIl0sImlhdCI6MTU5MzM0NzgzOSwiZXhwIjoxNTkzMzc2NjM5fQ.ienqU3sr2S0YZUqXwisqwhEWHirECbcXBKmEEGxNKigA3vnFXWJQzA4vr8yvbqjnCpkt32NHNcDXrdVCVTNdmA","tokenExpiryTime":1593376639373}`
      * 401 Unauthorized
