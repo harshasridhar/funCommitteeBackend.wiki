@@ -84,3 +84,10 @@
         `{"errorId":2001,"errorCode":"INVALID_ARGUMENTS","message":"Invalid guess id"}` <br>
         `{"errorId":2002,"errorCode":"INVALID_DATA_ACCESS","message":"Invalid Data Access, this incident will be reported"}` <br>
         `{"errorId":2002,"errorCode":"INVALID_DATA_ACCESS","message":"Data Invalid"}` <br>
+* ## Get Game Completion Status
+  * Description : This API is used to get the game completion status of a user
+  * Request : 
+    * URL : BaseUrl + /game/status
+    * Method : GET
+  * Response : <br>
+    `{"type":"gameStatusInfo","username":"abc@gmail.com","percentageCompletion":0.0,"status":"NOT_STARTED | IN_PROGRESS | COMPLETED"}` 
